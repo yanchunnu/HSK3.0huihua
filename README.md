@@ -1,1 +1,38 @@
-# HSK3.0huihua
+# HSK 3.0 회화(말하기) 모의고사 음원 · 차이홍중국어
+
+HSK 3.0 3·4·5·6급 말하기(口语) 모의고사집의 **실제 시험 진행 방식 음원**입니다.
+교재 표지의 QR코드를 스캔하면 아래 듣기 페이지가 열립니다.
+
+- 듣기 페이지: https://yanchunnu.github.io/HSK3.0huihua/
+- 3급: https://yanchunnu.github.io/HSK3.0huihua/level3/ (제1~10회)
+- 4·5·6급: 준비중
+
+## 3급 (HSK（三级）口语) 진행 시간
+
+| 부분 | 문항 | 시간 | 근거 |
+|---|---|---|---|
+| 전체 | 15문항 | 약 15분 (준비 6분 포함) | 공식 샘플 시험지 |
+| 第一部分 听后重复 | 1–8 | 문항당 10초 (제시음 후 답변) | 공식 샘플 시험지 "每题10秒" |
+| 第二部分 看图说话 | 9–13 | 문항당 15초 | 공식 샘플 시험지 "每题15秒" |
+| 第三部分 回答问题 | 14–15 | 준비 3분 + 답변 1분 30초 | 공식 샘플 시험지 |
+
+시작 안내(이름·국적·수험번호 질문, 각 10초), 문장 1회 재생, 삐— 제시음 위치는 공식 문서에서 확인되지 않아 기존 HSKK 진행 방식을 참고해 정했습니다.
+
+| 회차 | 파일 | 길이 |
+|---|---|---|
+| 第1套 | [`level3/HSK3_L3_Test01.mp3`](level3/HSK3_L3_Test01.mp3) | 14:19 |
+| 第2套 | [`level3/HSK3_L3_Test02.mp3`](level3/HSK3_L3_Test02.mp3) | 14:24 |
+| 第3套 | [`level3/HSK3_L3_Test03.mp3`](level3/HSK3_L3_Test03.mp3) | 14:21 |
+| 第4套 | [`level3/HSK3_L3_Test04.mp3`](level3/HSK3_L3_Test04.mp3) | 14:22 |
+| 第5套 | [`level3/HSK3_L3_Test05.mp3`](level3/HSK3_L3_Test05.mp3) | 14:20 |
+| 第6套 | [`level3/HSK3_L3_Test06.mp3`](level3/HSK3_L3_Test06.mp3) | 14:23 |
+| 第7套 | [`level3/HSK3_L3_Test07.mp3`](level3/HSK3_L3_Test07.mp3) | 14:22 |
+| 第8套 | [`level3/HSK3_L3_Test08.mp3`](level3/HSK3_L3_Test08.mp3) | 14:22 |
+| 第9套 | [`level3/HSK3_L3_Test09.mp3`](level3/HSK3_L3_Test09.mp3) | 14:23 |
+| 第10套 | [`level3/HSK3_L3_Test10.mp3`](level3/HSK3_L3_Test10.mp3) | 14:25 |
+
+음성: Microsoft Edge 신경망 TTS (안내 zh-CN-XiaoxiaoNeural 여성, 문제 문장 zh-CN-YunyangNeural 남성) · MP3 모노 32 kbps.
+
+본 음원과 문제는 공식 구조를 따라 새로 만든 모의고사 자료이며 실제 기출 음원이 아닙니다. 공식 정보: https://www.chinesetest.cn
+
+차이홍중국어 용인수지교육국 · 용인동백교습소 · 분당교육국 · 031-889-7215
